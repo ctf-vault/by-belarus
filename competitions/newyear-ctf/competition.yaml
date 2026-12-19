@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: newyear-ctf
+name: NewYear
+country: BY
+organizer:
+  name: Beavers0
+  website: https://grsu.by/
+website: http://ctf-spcs.mf.grsu.by/
+description: NewYear is a capture-the-flag competition organised by Beavers0. The archive contains 2 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1041/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2218
+  url: https://ctftime.org/event/2218/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3021
+  url: https://ctftime.org/event/3021/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/NewYear
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: newyear-ctf-2026-main-stego-003
+name: Santa_s_Report
+slug: 003-santa-s-report
+original_name: Santa_s_Report
+competition_id: newyear-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: stego
+original_category: steg
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/NewYear/2026/steg/Santa_s_Report
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
